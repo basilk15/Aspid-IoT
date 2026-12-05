@@ -20,15 +20,14 @@
         }
       } catch {}
     </script>
-   <link rel="preconnect" href="https://fonts.googleapis.com" />
-   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&family=Syne:wght@600;700&display=swap" />
    <link rel="stylesheet" href="styles.css?v=performance-5" />
    <link rel="stylesheet" href="baudtide.css?v=15" />
     <link rel="stylesheet" href="theme.css?v=17" />
     <link rel="stylesheet" href="design-taste.css?v=20" />
+    <link rel="stylesheet" href="site-polish.css?v=1" />
   </head>
   <body class="baudtide-page">
+    <a class="site-skip-link" href="#main-content">Skip to content</a>
     <header class="site-header" data-header>
       <div class="nav-shell">
         <span class="nav-shell-trace" aria-hidden="true">
@@ -249,7 +248,7 @@
       </div>
     </header>
 
-    <main>
+    <main id="main-content" tabindex="-1">
       <section class="baudtide-section" aria-label="BaudTide open-source product">
         <div class="baudtide-shell">
           <div class="baudtide-hero">
@@ -259,13 +258,14 @@
                 <span class="baudtide-wordmark">baud<span>tide</span></span>
               </div>
 
-              <h1 class="baudtide-title">Give every device a clearer signal.</h1>
+              <h1 class="baudtide-title">See what your devices are sending.</h1>
               <p class="baudtide-lede">
-                BaudTide is AspidIoT's open-source Linux serial workspace for ESP32, Arduino, and USB/TTY devices. It runs the whole bench, compares live and recorded telemetry, searches every capture, and carries a safe view onto your iPhone.
+                BaudTide is an open-source Linux serial monitor for ESP32, Arduino, and USB/TTY devices. Capture serial output, plot telemetry, and compare bench runs locally.
               </p>
 
               <div class="baudtide-actions">
-                <a class="button-link button-link-primary" href="https://github.com/basilk15/baudtide" target="_blank" rel="noreferrer">Open BaudTide on GitHub <span aria-hidden="true">↗</span></a>
+                <a class="button-link button-link-primary" href="https://github.com/basilk15/baudtide/releases/latest">Download for Linux</a>
+                <a class="button-link button-link-muted" href="https://github.com/basilk15/baudtide">View source</a>
                 <a class="button-link button-link-muted" href="#baudtide-features">Explore the workspace</a>
               </div>
             </div>
@@ -487,6 +487,6 @@
     </footer>
 
     <script src="theme.js?v=2"></script>
-    <script src="script.js?v=performance-6"></script>
+    <script src="script.js?v=performance-7"></script>
   </body>
 </html>

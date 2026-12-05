@@ -763,9 +763,17 @@ document.addEventListener("click", (event) => {
 
 window.addEventListener("keydown", (event) => {
   if (event.key === "Escape") {
+    const focusInProducts = dropdownPanel?.contains(document.activeElement);
+    const focusInMobileMenu = mobileMenu?.contains(document.activeElement);
     setDropdownState(false);
     setMobileMenuState(false);
     setMobileProductsState(false);
+
+    if (focusInProducts) {
+      dropdownToggle?.focus();
+    } else if (focusInMobileMenu) {
+      navToggle?.focus();
+    }
   }
 });
 
